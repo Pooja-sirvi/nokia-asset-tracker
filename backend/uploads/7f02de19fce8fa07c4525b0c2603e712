@@ -1,0 +1,6 @@
+DELL-LT-001,Dell,Latitude 5420,2023-01-15,available,, ,,,,,
+HP-LT-002,HP,EliteBook 840 G8,2023-02-20,available,, ,,,,,
+DELL-LT-006,Dell,Latitude 5420,2023-01-20,assigned,EMP001,John Smith,john.smith@company.com,,MGR001,manager1@company.com,CC001
+HP-LT-007,HP,EliteBook 840 G8,2023-02-15,assigned,EMP002,Sarah Johnson,sarah.johnson@company.com,,MGR001,manager1@company.com,CC001
+HP-MON-011,HP,Z27 Monitor,2023-06-01,available,, ,,,,,
+LOGITECH-KB-013,Logitech,MX Keys,2023-06-10,available,, ,,,,,
